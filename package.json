@@ -1,0 +1,42 @@
+{
+  "name": "signalk-sqlite",
+  "version": "0.0.1",
+  "description": "Store Signal K data in a SQLite database",
+  "keywords": [
+    "signalk-node-server-plugin",
+    "sqlite",
+    "history"
+  ],
+  "homepage": "https://github.com/bkeepers/signalk-sqlite#readme",
+  "bugs": {
+    "url": "https://github.com/bkeepers/signalk-sqlite/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/bkeepers/signalk-sqlite.git"
+  },
+  "license": "ISC",
+  "author": "Brandon Keepers",
+  "type": "module",
+  "exports": {
+    ".": {
+      "import": "./dist/index.js"
+    }
+  },
+  "scripts": {
+    "build": "tsc -b",
+    "prepare": "npm run build",
+    "test": "vitest"
+  },
+  "dependencies": {
+    "@signalk/server-api": "^2.8.0"
+  },
+  "devDependencies": {
+    "@tsconfig/node-lts": "^22.0.2",
+    "@types/node": "^24.5.2",
+    "typescript": "^5.9.2"
+  },
+  "engines": {
+    "node": ">=22.5.0"
+  }
+}
